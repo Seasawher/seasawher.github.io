@@ -77,7 +77,7 @@ htmlId := some "talks"
 
   [TPP2026](https://auto-res.github.io/tpp2026/ja/)
 
-# 論文・著書
+# 出版物
 %%%
 htmlId := some "publications"
 %%%
