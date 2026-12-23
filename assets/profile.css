@@ -16,7 +16,7 @@
   --gutter: clamp(1.25rem, 5vw, 4rem);
   --space: clamp(3.25rem, 6vw, 5.25rem);
   font: 100%/1.78 Inter, "Hiragino Sans", "Yu Gothic Medium", Meiryo, sans-serif;
-  background: #bde1fb;
+  background: #fbfdff;
   color: var(--body);
   scroll-padding-top: 6rem;
 }
@@ -27,29 +27,14 @@ body, h1, h2, p, dl, dd { margin: 0; }
 body::before {
   content: "";
   position: fixed;
-  inset: 0 -7vw;
+  inset: 0;
   z-index: -1;
-  pointer-events: none;
-  background: url("sky.jpg") center / cover no-repeat;
-  opacity: .78;
-}
-
-@keyframes cloud-drift {
-  from { transform: translateX(-6vw); }
-  to { transform: translateX(6vw); }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  body::before {
-    animation: cloud-drift 80s ease-in-out -36s infinite alternate;
-  }
-}
-
-@media (orientation: portrait) {
-  body::before {
-    background-position: 17% center;
-    animation-duration: 48s;
-  }
+  background:
+    url("tide.svg") center top / 100% 47.5rem no-repeat,
+    radial-gradient(ellipse 45% 37rem at 4% 0, #d3f6ff, transparent),
+    radial-gradient(ellipse 36% 34rem at 100% 0, #e3eaff, transparent),
+    radial-gradient(ellipse 38% 36rem at 12% 65%, #ebf5ff, transparent),
+    #fbfdff;
 }
 
 a {
@@ -115,27 +100,11 @@ nav [aria-current="page"] {
 }
 
 main {
-  --sheet-gap: clamp(1rem, 2.4vw, 2.25rem);
-  --sheet-padding: clamp(1.25rem, 4vw, 3.5rem);
   display: grid;
   grid-template-columns: 16rem minmax(0, 1fr);
   gap: var(--space);
   align-items: start;
-  position: relative;
-  isolation: isolate;
-  margin-block: var(--sheet-gap);
-  padding-block: calc(var(--space) - var(--sheet-gap)) var(--space);
-}
-
-main::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0 calc(-1 * var(--sheet-padding));
-  border: 1px solid rgb(255 255 255 / 85%);
-  border-radius: 1.75rem;
-  background: linear-gradient(110deg, rgb(255 255 255 / 68%), rgb(255 255 255 / 84%) 45%, rgb(255 255 255 / 72%));
-  box-shadow: 0 12px 50px #26578415;
+  padding-block: var(--space) 7rem;
 }
 
 .identity {
@@ -321,13 +290,8 @@ code {
 @media (max-width: 50rem) {
   .bar { min-height: 4rem; }
   nav a { padding: .57rem .72rem; font-size: .805rem; }
-  main {
-    --sheet-padding: min(1.5rem, 3vw);
-    display: block;
-    width: min(40rem, 100% - 4rem);
-    padding: 2rem 0 3rem;
-  }
-  main::before { border-radius: 1.25rem; }
+  body::before { background-size: 150% 27rem, auto, auto, auto; }
+  main { display: block; max-width: 40rem; padding: 2.5rem 0 4rem; }
   .identity {
     position: static;
     display: flex;
@@ -348,7 +312,6 @@ code {
 }
 
 @media (max-width: 38rem) {
-  main { width: calc(100% - 3.5rem); }
   .identity { gap: 5vw; }
   .avatar { width: 28vw; max-width: 7.5rem; }
   .actions a { gap: .3rem; padding-inline: .65rem; }
@@ -365,7 +328,6 @@ code {
 
 @media (max-width: 22rem) {
   :root { --gutter: 1rem; }
-  main { width: calc(100% - 2.75rem); }
   nav a { padding-inline: .5rem; }
   .identity { flex-direction: column; text-align: center; }
   .avatar { width: 7.5rem; }
