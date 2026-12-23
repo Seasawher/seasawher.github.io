@@ -40,7 +40,7 @@ htmlId := some "background"
 
 : {htmlSpan (class := "active")}[2026年4月 – 2031年3月]
 
-  [理化学研究所 AIP 深層学習理論チーム](https://aip.riken.jp/labs/math_intel/deep_learn_theory/) 客員研究員
+  [理化学研究所 AIP 深層学習理論チーム](https://www.riken.jp/en/research/labs/aip/math/deep_learn_theory/index.html) 客員研究員
 
 # 発表
 %%%
