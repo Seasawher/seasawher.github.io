@@ -13,6 +13,7 @@
   --link: #1266ce;
   --line: #dfeaf5;
   --width: 66rem;
+  --bar-height: 4.75rem;
   --gutter: clamp(1.25rem, 5vw, 4rem);
   --space: clamp(3.25rem, 6vw, 5.25rem);
   font: 100%/1.78 Inter, "Hiragino Sans", "Yu Gothic Medium", Meiryo, sans-serif;
@@ -23,6 +24,7 @@
 
 * { box-sizing: border-box; }
 body, h1, h2, p, dl, dd { margin: 0; }
+body { padding-top: calc(var(--bar-height) + 1px); }
 
 body::before {
   content: "";
@@ -50,8 +52,8 @@ a:focus-visible {
 }
 
 header {
-  position: sticky;
-  top: 0;
+  position: fixed;
+  inset: 0 0 auto;
   z-index: 1;
   background: rgb(255 255 255 / 74%);
   backdrop-filter: blur(20px);
@@ -69,7 +71,7 @@ header {
 }
 
 .bar {
-  min-height: 4.75rem;
+  min-height: var(--bar-height);
   justify-content: flex-end;
 }
 
@@ -109,7 +111,7 @@ main {
 
 .identity {
   position: sticky;
-  top: calc(4.75rem + var(--space));
+  top: calc(var(--bar-height) + var(--space));
   text-align: center;
 }
 
@@ -287,7 +289,7 @@ code {
 }
 
 @media (max-width: 50rem) {
-  .bar { min-height: 4rem; }
+  :root { --bar-height: 4rem; }
   nav a { padding: .57rem .72rem; font-size: .805rem; }
   body::before { background-size: 150% 27rem, auto, auto, auto; }
   main { display: block; max-width: 40rem; padding: 2.5rem 0 4rem; }

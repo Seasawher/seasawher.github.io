@@ -35,6 +35,7 @@ def profileTheme : Theme := { Theme.default with
           <link rel="alternate" hreflang="ja" href="ja/"/>
           <link rel="icon" href="data:,"/>
           <link rel="stylesheet" href="assets/profile.css"/>
+          <script type="module" src="assets/language.js"></script>
         </head>
         <body>
           <header>
