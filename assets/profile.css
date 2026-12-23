@@ -45,7 +45,7 @@ a {
   text-underline-offset: .2em;
 }
 
-a:focus-visible, button:focus-visible {
+:where(a, button):focus-visible {
   outline: 3px solid #3987ed;
   outline-offset: 4px;
   border-radius: 4px;
@@ -122,8 +122,20 @@ main {
   display: block;
   margin: 0 auto 1.6rem;
   width: 12.5rem;
-  height: auto;
+  padding: 0;
+  border: 0;
   border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+  perspective: 36rem;
+}
+
+.avatar img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
   border: .375rem solid white;
   box-shadow: 0 14px 45px #19599520, 0 3px 8px #1959950c;
 }
@@ -199,22 +211,26 @@ h2::before {
 #contact { --icon: url("icons.svg#contact"); }
 
 #background + dl {
+  --timeline: linear-gradient(#d3e7ff, #d3e7ff) left top / 2px 100% no-repeat;
   display: grid;
   grid-template-columns: max-content 1fr;
   column-gap: 1.65rem;
   margin-left: 1.22rem;
   font-size: .95rem;
-  background: linear-gradient(#d3e7ff, #d3e7ff) left .9rem / 2px calc(100% - 1.8rem) no-repeat;
 }
 
 #background + dl dt {
   position: relative;
   padding: .125rem 0 1.42rem 1.6rem;
+  background: var(--timeline);
   color: var(--muted);
   font-weight: 500;
   font-size: .855rem;
   font-variant-numeric: tabular-nums;
 }
+
+#background + dl dt:first-of-type { background-position: left .9rem; }
+#background + dl dt:last-of-type { background-size: 2px .9rem; }
 
 #background + dl dt::before {
   content: "";
@@ -235,6 +251,21 @@ h2::before {
 
 #background + dl dd { padding-bottom: 1.3rem; }
 #background + dl :is(dt, dd):last-of-type { padding-bottom: 0; }
+
+#background + dl .location { --icon: url("icons.svg#location"); }
+#background + dl .affiliation { --icon: url("icons.svg#affiliation"); }
+
+#background + dl :is(.location, .affiliation):not(:empty) {
+  display: block;
+  margin-top: .15rem;
+  padding-left: 1.45em;
+  background: var(--icon) left .25em / 1.15em no-repeat;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.65;
+  word-break: keep-all;
+  text-wrap: balance;
+}
 
 :is(#talks, #publications) + dl dt a {
   display: flex;
@@ -304,7 +335,8 @@ code {
     margin-bottom: 2.75rem;
     text-align: left;
   }
-  .avatar { width: 8.5rem; margin: 0; border-width: 4px; }
+  .avatar { width: 8.5rem; margin: 0; }
+  .avatar img { border-width: 4px; }
   h1 { font-size: 1.7rem; }
   .identity p { font-size: .95rem; }
   .actions { margin-top: .75rem; }
@@ -323,11 +355,10 @@ code {
   #background + dl {
     grid-template-columns: 1fr;
     margin-left: 1.06rem;
-    background-size: 2px calc(100% - 3.5rem);
   }
   #background + dl dt { padding: 0 0 .18rem 1.25rem; }
   #background + dl dd { padding-left: 1.25rem; }
-  #background + dl:lang(ja) dd a { display: block; }
+  #background + dl dd:not(:last-of-type) { background: var(--timeline); }
 }
 
 @media (max-width: 22rem) {

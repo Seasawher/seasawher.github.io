@@ -20,27 +20,33 @@ htmlId := some "background"
 
 : 1997年9月
 
-  生まれ
+  生誕
+  {htmlSpan (class := "location")}[滋賀県]
 
 : 2016年4月 – 2020年3月
 
-  京都大学 学士（理学）
+  学士（理学）
+  {htmlSpan (class := "affiliation")}[京都大学理学部]
 
 : 2020年4月 – 2022年3月
 
-  京都大学 修士（理学）
+  修士（理学）
+  {htmlSpan (class := "affiliation")}[京都大学 理学研究科 数学・数理解析専攻]
 
 : 2022年4月 – 2024年1月
 
   Web エンジニア
+  {htmlSpan (class := "location")}[大阪府]
 
 : {htmlSpan (class := "active")}[2024年2月 – 現在]
 
-  [Proxima Technology](https://proxima-ai-tech.com/) ソフトウェアエンジニア
+  ソフトウェアエンジニア
+  {htmlSpan (class := "affiliation")}[[Proxima Technology](https://proxima-ai-tech.com/)]
 
 : {htmlSpan (class := "active")}[2026年4月 – 2031年3月]
 
-  [理化学研究所 AIP 深層学習理論チーム](https://www.riken.jp/en/research/labs/aip/math/deep_learn_theory/index.html) 客員研究員
+  客員研究員
+  {htmlSpan (class := "affiliation")}[[理化学研究所 AIP 深層学習理論チーム](https://www.riken.jp/en/research/labs/aip/math/deep_learn_theory/index.html)]
 
 # 発表
 %%%

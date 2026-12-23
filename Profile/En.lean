@@ -21,26 +21,32 @@ htmlId := some "background"
 : Sep 1997
 
   Born
+  {htmlSpan (class := "location")}[Shiga Prefecture, Japan]
 
 : Apr 2016 – Mar 2020
 
-  Bachelor of Science, Kyoto University
+  Bachelor of Science
+  {htmlSpan (class := "affiliation")}[Kyoto University]
 
 : Apr 2020 – Mar 2022
 
-  Master of Science in Mathematics, Kyoto University
+  Master of Science in Mathematics
+  {htmlSpan (class := "affiliation")}[Kyoto University]
 
 : Apr 2022 – Jan 2024
 
   Web Engineer
+  {htmlSpan (class := "location")}[Osaka Prefecture, Japan]
 
 : {htmlSpan (class := "active")}[Feb 2024 – Present]
 
-  Software Engineer, [Proxima Technology](https://proxima-ai-tech.com/)
+  Software Engineer
+  {htmlSpan (class := "affiliation")}[[Proxima Technology](https://proxima-ai-tech.com/)]
 
 : {htmlSpan (class := "active")}[Apr 2026 – Mar 2031]
 
-  Visiting Scientist, [RIKEN AIP, Deep Learning Theory Team](https://aip.riken.jp/labs/math_intel/deep_learn_theory/)
+  Visiting Scientist
+  {htmlSpan (class := "affiliation")}[[RIKEN AIP, Deep Learning Theory Team](https://aip.riken.jp/labs/math_intel/deep_learn_theory/)]
 
 # Talks
 %%%

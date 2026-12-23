@@ -5,11 +5,13 @@ open Verso Genre Blog
 open Lean (Html)
 
 open Output Html Template in
-def profileMain (name otherName otherLang : String) (content : Html) : Html :=
+def profileMain (name otherName otherLang spinLabel : String) (content : Html) : Html :=
   html%{
     <main>
       <div class="identity">
-        <img class="avatar" src="assets/avatar.jpg" width="200" height="200" alt={name}/>
+        <button class="avatar" type="button" aria-label={spinLabel}>
+          <img src="assets/avatar.jpg" width="200" height="200" alt={name} draggable="false"/>
+        </button>
         <div>
           <h1>{name}</h1>
           <p lang={otherLang}>{otherName}</p>
@@ -32,9 +34,9 @@ def profileTheme : Theme := { Theme.default with
       | throw <| .wrongParamType "content" ``Html
     let (ja, en) := Profile.translations nodes
     return html%{
-      {profileMain Profile.ja.titleString Profile.en.titleString "en" ja}
+      {profileMain Profile.ja.titleString Profile.en.titleString "en" "プロフィール画像を回す" ja}
       <template id="english">
-        {profileMain Profile.en.titleString Profile.ja.titleString "ja" en}
+        {profileMain Profile.en.titleString Profile.ja.titleString "ja" "Spin profile picture" en}
       </template>
     }
   primaryTemplate := do
@@ -49,6 +51,7 @@ def profileTheme : Theme := { Theme.default with
           <link rel="icon" href="data:,"/>
           <link rel="stylesheet" href="assets/profile.css"/>
           <script type="module" src="assets/language.js"></script>
+          <script type="module" src="assets/avatar.js"></script>
         </head>
         <body>
           <header>
