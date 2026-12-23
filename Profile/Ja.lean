@@ -9,13 +9,7 @@ open Verso Genre Blog
 htmlId := some "about"
 %%%
 
-井上亜星です。Proxima Technology でソフトウェアエンジニアとして働きながら、理化学研究所 AIP の客員研究員を務めています。
-
-京都大学で数学を学び、同大学の数理解析研究所で修士号を取得しました。
-
-純粋数学と計算機科学をつなぐ [Lean](https://lean-lang.org/) に魅力を感じています。数学を専攻した人にとって、Lean を TeX と同じくらい身近な存在にするのが目標です。
-
-そのために、日本語で Lean について話せるコミュニティ [lean-ja](https://discord.gg/qR5hqRGj3N) の立ち上げに携わりました。今は、Lean の日本語ドキュメントを充実させることに力を入れています。
+ほげほげ
 
 # 経歴
 %%%

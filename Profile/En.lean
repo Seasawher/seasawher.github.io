@@ -9,13 +9,7 @@ open Verso Genre Blog
 htmlId := some "about"
 %%%
 
-Hello! I’m Asei Inoue, a software engineer at Proxima Technology and a visiting scientist at RIKEN AIP.
-
-I studied mathematics at Kyoto University and earned my master’s degree at its Research Institute for Mathematical Sciences (RIMS).
-
-I’m interested in how [Lean](https://lean-lang.org/) can bring pure mathematics and computer science closer together. My goal is for every mathematics graduate to be as familiar with Lean as they are with TeX.
-
-I helped start [lean-ja](https://discord.gg/qR5hqRGj3N), a Japanese-speaking community for Lean users. These days, I focus on making more Lean documentation available in Japanese.
+hogehoge
 
 # Background
 %%%
