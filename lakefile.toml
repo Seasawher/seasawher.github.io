@@ -1,0 +1,14 @@
+name = "profile"
+defaultTargets = ["generate-site"]
+
+[[require]]
+name = "verso"
+git = "https://github.com/leanprover/verso.git"
+rev = "ab16cf436be3799d6b2680647e9bb8c0d606e845"
+
+[[lean_lib]]
+name = "Profile"
+
+[[lean_exe]]
+name = "generate-site"
+root = "Main"
