@@ -45,7 +45,7 @@ a {
   text-underline-offset: .2em;
 }
 
-a:focus-visible {
+a:focus-visible, button:focus-visible {
   outline: 3px solid #3987ed;
   outline-offset: 4px;
   border-radius: 4px;
@@ -65,7 +65,7 @@ header {
   margin-inline: auto;
 }
 
-.bar, nav, .actions, .actions a, h2 {
+.bar, .languages, .actions, .actions a, h2 {
   display: flex;
   align-items: center;
 }
@@ -75,15 +75,18 @@ header {
   justify-content: flex-end;
 }
 
-nav {
+.languages {
   background: #eaf1f9;
   padding: .25rem;
   border-radius: 2rem;
   box-shadow: inset 0 1px 2px #244a7010;
 }
 
-nav a {
-  text-align: center;
+.languages button {
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  font-family: inherit;
   padding: .375rem 1rem;
   font-size: .875rem;
   line-height: 1.5;
@@ -92,9 +95,9 @@ nav a {
   color: #4f6783;
 }
 
-nav a:hover { color: var(--link); }
+.languages button:hover { color: var(--link); }
 
-nav [aria-current="page"] {
+.languages [aria-pressed="true"] {
   background: white;
   color: #1765d5;
   font-weight: 650;
@@ -290,7 +293,7 @@ code {
 
 @media (max-width: 50rem) {
   :root { --bar-height: 4rem; }
-  nav a { padding: .57rem .72rem; font-size: .805rem; }
+  .languages button { padding: .57rem .72rem; font-size: .805rem; }
   body::before { background-size: 150% 27rem, auto, auto, auto; }
   main { display: block; max-width: 40rem; padding: 2.5rem 0 4rem; }
   .identity {

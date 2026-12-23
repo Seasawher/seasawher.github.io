@@ -1,74 +1,37 @@
-const nav = document.querySelector("header nav");
-const links = [...nav.querySelectorAll("a[hreflang]")];
-const initialLang = document.documentElement.lang;
-const alternate = links.find(link => link.lang !== initialLang);
-
-function profile(doc) {
-  return {
-    title: doc.title,
-    label: doc.querySelector("header nav").getAttribute("aria-label"),
-    main: doc.querySelector("main"),
-  };
-}
-
-// Keep both translations in memory, with only the active one in the document.
-const pages = new Map([[initialLang, profile(document)]]);
-async function loadTranslation() {
-  const response = await fetch(alternate.href);
-  if (!response.ok) return;
-  const doc = new DOMParser().parseFromString(await response.text(), "text/html");
-  if (doc.documentElement.lang === alternate.lang && doc.querySelector("main article")) {
-    pages.set(alternate.lang, profile(doc));
-  }
-}
-const ready = loadTranslation().catch(() => {}); // Keep the ordinary links as a fallback.
+const languages = document.querySelector(".languages");
+const buttons = languages.querySelectorAll("button");
+const pages = {
+  ja: document.querySelector("main"),
+  en: document.getElementById("english").content.querySelector("main"),
+};
 
 function show(lang) {
-  const page = pages.get(lang);
   if (document.documentElement.lang === lang) return;
 
-  // Match the heading or list entry nearest the fixed header across translations.
+  // Keep the heading or list entry nearest the header in the same place.
   const markers = "article h2, article dt";
   const edge = document.querySelector("header").getBoundingClientRect().bottom;
   const offsets = [...document.querySelectorAll(markers)].map(el => el.getBoundingClientRect().top);
-  const index = offsets.reduce((i, y, j) => Math.abs(y - edge) < Math.abs(offsets[i] - edge) ? j : i, 0);
+  const index = offsets.reduce((i, y, j) =>
+    Math.abs(y - edge) < Math.abs(offsets[i] - edge) ? j : i, 0);
   const atTop = window.scrollY <= 0;
   const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
 
-  document.querySelector("main").replaceWith(page.main);
+  const page = pages[lang];
+  document.querySelector("main").replaceWith(page);
   document.documentElement.lang = lang;
-  document.title = page.title;
-  nav.setAttribute("aria-label", page.label);
-  for (const link of links) {
-    link.setAttribute("aria-current", link.lang === lang ? "page" : "false");
+  document.title = page.querySelector("h1").textContent;
+  languages.setAttribute("aria-label", lang === "ja" ? "言語" : "Language");
+  for (const button of buttons) {
+    button.setAttribute("aria-pressed", String(button.lang === lang));
   }
 
   if (atTop) return;
-  const marker = page.main.querySelectorAll(markers)[index];
+  const marker = page.querySelectorAll(markers)[index];
   if (atBottom) window.scrollTo(0, document.documentElement.scrollHeight);
   else if (marker) window.scrollBy(0, marker.getBoundingClientRect().top - offsets[index]);
 }
 
-let requested = initialLang;
-for (const link of links) {
-  link.addEventListener("click", async event => {
-    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    requested = link.lang;
-    await ready;
-    if (requested !== link.lang || requested === document.documentElement.lang) return;
-
-    const url = new URL(link.href);
-    url.search = location.search;
-    url.hash = location.hash;
-    if (!pages.has(requested)) return location.assign(url);
-    history.pushState(null, "", url);
-    show(requested);
-  });
+for (const button of buttons) {
+  button.addEventListener("click", () => show(button.lang));
 }
-
-window.addEventListener("popstate", () => {
-  requested = links.find(link => link.pathname === location.pathname)?.lang ?? initialLang;
-  if (pages.has(requested)) show(requested);
-  else location.reload();
-});
