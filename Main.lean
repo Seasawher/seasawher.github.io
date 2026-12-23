@@ -20,6 +20,10 @@ def profileMain (name otherName otherLang spinLabel : String) (content : Html) :
               <img src="assets/icons.svg#github" alt="" width="18" height="18"/>
               GitHub
             </a>
+            <a href="https://seasawher.fanbox.cc/">
+              <img src="assets/icons.svg#fanbox" alt="" width="18" height="18"/>
+              pixivFANBOX
+            </a>
           </div>
         </div>
       </div>

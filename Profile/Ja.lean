@@ -94,19 +94,25 @@ htmlId := some "talks"
 htmlId := some "publications"
 %%%
 
-: [自然数を作って学ぶ Lean 言語](https://www.lambdanote.com/products/n-vol-5-no-1)
+- [![](assets/publications/thumbnails/lambda-vol5.png)
+  {htmlSpan (class := "date")}[2025年3月]
+  自然数を作って学ぶ Lean 言語](https://www.lambdanote.com/products/n-vol-5-no-1)
 
-  n月刊ラムダノート Vol.5, No.1（2025年）
+  [n月刊ラムダノート Vol.5, No.1](https://www.lambdanote.com/collections/n)
 
-: [ゼロから始める Lean 言語入門 ― 手を動かして学ぶ形式数学ライブラリ開発](https://www.lambdanote.com/products/leanbook)
+- [![](assets/publications/thumbnails/leanbook.jpg)
+  {htmlSpan (class := "date")}[2025年9月]
+  ゼロから始める Lean 言語入門 ― {htmlSpan (class := "phrase")}[手を動かして学ぶ形式数学ライブラリ開発]](https://www.lambdanote.com/products/leanbook)
 
-  ラムダノート
+  [ラムダノート](https://www.lambdanote.com/)
 
-: [An Additive Approximation Scheme for the Nash Social Welfare Maximization with Identical Additive Valuations](https://arxiv.org/abs/2201.01419)
+- [![](assets/publications/thumbnails/jorsj-68-133.png)
+  {htmlSpan (class := "date")}[2025年10月]
+  An Additive Approximation Scheme for the Nash Social Welfare Maximization with Identical Additive Valuations](https://arxiv.org/abs/2201.01419)
 
-  Journal of the Operations Research Society of Japan [第68巻 第4号（2025年）](https://www.jstage.jst.go.jp/article/jorsj/68/4/68_133/_article)
+  [Journal of the Operations Research Society of Japan 第68巻 第4号](https://www.jstage.jst.go.jp/article/jorsj/68/4/68_133/_article)
 
-  [2026年 日本オペレーションズ・リサーチ学会 論文賞](https://orsj.org/award-history) 受賞
+  {htmlSpan (class := "award")}[[2026年 日本オペレーションズ・リサーチ学会 論文賞](https://orsj.org/award-history) 受賞]
 
 # 連絡先
 %%%

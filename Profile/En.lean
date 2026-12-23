@@ -94,19 +94,25 @@ htmlId := some "talks"
 htmlId := some "publications"
 %%%
 
-: [Learning Lean by building the natural numbers](https://www.lambdanote.com/products/n-vol-5-no-1)
+- [![](assets/publications/thumbnails/lambda-vol5.png)
+  {htmlSpan (class := "date")}[Mar 2025]
+  Learning Lean by building the natural numbers](https://www.lambdanote.com/products/n-vol-5-no-1)
 
-  n月刊ラムダノート, Vol. 5, No. 1 (2025) · In Japanese
+  [n月刊ラムダノート, Vol. 5, No. 1](https://www.lambdanote.com/collections/n) · In Japanese
 
-: [Lean from scratch — A hands-on introduction to developing a formal mathematics library](https://www.lambdanote.com/products/leanbook)
+- [![](assets/publications/thumbnails/leanbook.jpg)
+  {htmlSpan (class := "date")}[Sep 2025]
+  Introduction to the Lean Language from Zero — {htmlSpan (class := "phrase")}[A hands-on] introduction to developing a formal mathematics library](https://www.lambdanote.com/products/leanbook)
 
-  Lambda Note · In Japanese
+  [Lambda Note](https://www.lambdanote.com/) · In Japanese
 
-: [An Additive Approximation Scheme for the Nash Social Welfare Maximization with Identical Additive Valuations](https://arxiv.org/abs/2201.01419)
+- [![](assets/publications/thumbnails/jorsj-68-133.png)
+  {htmlSpan (class := "date")}[Oct 2025]
+  An Additive Approximation Scheme for the Nash Social Welfare Maximization with Identical Additive Valuations](https://arxiv.org/abs/2201.01419)
 
-  Journal of the Operations Research Society of Japan, [Vol. 68, No. 4 (2025)](https://www.jstage.jst.go.jp/article/jorsj/68/4/68_133/_article)
+  [Journal of the Operations Research Society of Japan, Vol. 68, No. 4](https://www.jstage.jst.go.jp/article/jorsj/68/4/68_133/_article)
 
-  [2026 Best JORSJ/TORSJ Paper of the Year](https://orsj.org/award-history)
+  {htmlSpan (class := "award")}[[2026 Best JORSJ/TORSJ Paper of the Year](https://orsj.org/award-history)]
 
 # Contact
 %%%
