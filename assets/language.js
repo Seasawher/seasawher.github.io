@@ -9,7 +9,7 @@ function show(lang) {
   if (document.documentElement.lang === lang) return;
 
   // Keep the heading or list entry nearest the header in the same place.
-  const markers = "article h2, article dt";
+  const markers = "article h2, article dt, #talks + ul li";
   const edge = document.querySelector("header").getBoundingClientRect().bottom;
   const offsets = [...document.querySelectorAll(markers)].map(el => el.getBoundingClientRect().top);
   const index = offsets.reduce((i, y, j) =>

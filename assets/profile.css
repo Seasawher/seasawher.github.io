@@ -267,22 +267,68 @@ h2::before {
   text-wrap: balance;
 }
 
-:is(#talks, #publications) + dl dt a {
-  display: flex;
-  gap: 1rem;
-  justify-content: space-between;
-  align-items: baseline;
+#talks + ul p:first-child a, #publications + dl dt a {
   font-weight: 630;
   color: var(--ink);
   line-height: 1.65;
 }
 
-:is(#talks, #publications) + dl dt a:hover { color: var(--link); }
+#talks + ul p:first-child a:hover, #publications + dl dt a:hover { color: var(--link); }
 
-#talks + dl dt a::after {
+#talks + ul {
+  --thumbnail: clamp(9rem, 16vw, 12rem);
+  display: grid;
+  gap: 1.875rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#talks + ul li {
+  position: relative;
+  display: grid;
+  align-content: center;
+  min-height: calc(var(--thumbnail) * 9 / 16);
+  padding-left: calc(var(--thumbnail) + 1.35rem);
+}
+
+#talks + ul:lang(ja) { word-break: auto-phrase; }
+
+#talks + ul p:first-child a {
+  display: block;
+  text-wrap: balance;
+}
+
+#talks + ul img {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  translate: 0 -50%;
+  width: var(--thumbnail);
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 40%;
+  background: #edf4fc;
+  border: 1px solid #d8e4f1;
+  border-radius: .55rem;
+  box-shadow: 0 3px 9px #1959950c;
+}
+
+#talks + ul a:is(:hover, :focus-visible) img { border-color: #8bbcf7; }
+
+#talks + ul .date {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  margin-bottom: .3rem;
+  color: var(--muted);
+  font-size: .855rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+#talks + ul .date::after {
   content: "PDF";
-  flex: none;
-  white-space: nowrap;
   color: var(--link);
   font-size: .69rem;
   font-weight: 650;
@@ -292,6 +338,13 @@ h2::before {
   border-radius: .375rem;
 }
 
+#publications + dl dt a {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
 #publications + dl dt a::after {
   content: "";
   flex: 0 0 1em;
@@ -299,13 +352,13 @@ h2::before {
   background: url("icons.svg#external") center / contain no-repeat;
 }
 
-:is(#talks, #publications) + dl dd {
+#talks + ul p + p, #publications + dl dd {
   font-size: .9rem;
   color: var(--muted);
   margin-top: .2rem;
 }
 
-:is(#talks, #publications) + dl dd + dt { margin-top: 1.5rem; }
+#publications + dl dd + dt { margin-top: 1.5rem; }
 dd p + p { margin-top: .25rem; }
 code {
   background: #e8f2fc;
@@ -345,6 +398,15 @@ code {
   h2:lang(ja) { font-size: 1.3rem; }
   h2::before { width: 2.2rem; height: 2.2rem; background-size: 1.25rem; }
   section + section { margin-top: 2rem; padding-top: 2rem; }
+  #talks + ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+  #talks + ul li { display: block; min-height: 0; padding-left: 0; }
+  #talks + ul img {
+    position: static;
+    display: block;
+    translate: none;
+    width: 100%;
+    margin-bottom: .85rem;
+  }
 }
 
 @media (max-width: 38rem) {

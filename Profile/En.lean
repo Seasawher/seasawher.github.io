@@ -53,27 +53,39 @@ htmlId := some "background"
 htmlId := some "talks"
 %%%
 
-: [Tools for writing documentation and textbooks in Lean](assets/PPL2025.pdf)
+- [![](assets/presentations/thumbnails/PPL2025.png)
+  {htmlSpan (class := "date")}[Mar 2025]
+  Tools for writing documentation and textbooks in Lean](assets/presentations/PPL2025.pdf)
 
   [27th Workshop on Programming and Programming Languages (PPL 2025)](https://jssst-ppl.org/workshop/2025/program.html#pgroup-A)
 
-: [Is Lean a purely functional language for the next generation?](assets/fp_matsuri_2025.pdf)
+- [![](assets/presentations/thumbnails/fp_matsuri_2025.png)
+  {htmlSpan (class := "date")}[Jun 2025]
+  Is Lean a purely functional language for the next generation?](assets/presentations/fp_matsuri_2025.pdf)
 
   [Functional Programming Matsuri 2025](https://fortee.jp/2025fp-matsuri)
 
-: [Writing a book in Lean](assets/TPP2025.pdf)
+- [![](assets/presentations/thumbnails/TPP2025.png)
+  {htmlSpan (class := "date")}[Dec 2025]
+  Writing a book in Lean](assets/presentations/TPP2025.pdf)
 
   [TPP 2025](https://tpp2025.blogspot.com/)
 
-: [Automating dependency updates for Lean projects](assets/lambda_kansai_2026.pdf)
+- [![](assets/presentations/thumbnails/lambda_kansai_2026.png)
+  {htmlSpan (class := "date")}[Jan 2026]
+  Automating dependency updates for Lean projects](assets/presentations/lambda_kansai_2026.pdf)
 
   [λ Kansai in Winter 2026](https://lambda-kansai.connpass.com/event/370812/)
 
-: [Is Lean just a tool for checking proofs?](assets/ai4math7.pdf)
+- [![](assets/presentations/thumbnails/ai4math7.png)
+  {htmlSpan (class := "date")}[Jul 2026]
+  Is Lean just a tool for checking proofs?](assets/presentations/ai4math7.pdf)
 
   [AI for Math, 2nd meeting](https://aiformath.jp/meetings/2026-07-17-02/)
 
-: [Proving imperative programs in Lean](assets/TPP2026.pdf)
+- [![](assets/presentations/thumbnails/TPP2026.png)
+  {htmlSpan (class := "date")}[Nov 2026]
+  Proving imperative programs in Lean](assets/presentations/TPP2026.pdf)
 
   [TPP 2026](https://auto-res.github.io/tpp2026/ja/)
 
