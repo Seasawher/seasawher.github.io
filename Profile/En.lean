@@ -9,7 +9,9 @@ open Verso Genre Blog
 htmlId := some "about"
 %%%
 
-hogehoge
+I’m learning [Lean](https://lean-lang.org/).
+I believe Lean will bridge mathematics and computer science and give rise to a new mathematical community.
+I want to help build that community on a solid foundation.
 
 # Background
 %%%
@@ -32,11 +34,11 @@ htmlId := some "background"
 
   Web Engineer
 
-: Feb 2024 – Present
+: {htmlSpan (class := "active")}[Feb 2024 – Present]
 
   Software Engineer, [Proxima Technology](https://proxima-ai-tech.com/)
 
-: Apr 2026 – Mar 2031
+: {htmlSpan (class := "active")}[Apr 2026 – Mar 2031]
 
   Visiting Scientist, [RIKEN AIP, Deep Learning Theory Team](https://aip.riken.jp/labs/math_intel/deep_learn_theory/)
 

@@ -9,7 +9,9 @@ open Verso Genre Blog
 htmlId := some "about"
 %%%
 
-ほげほげ
+[Lean 言語](https://lean-lang.org/)に興味があって勉強しています。
+Lean は数学と計算機科学をつなぐ架け橋となり、新たな数学コミュニティを作り出すでしょう。
+私はそれが正しく実現されるよう、尽力したいと思っています。
 
 # 経歴
 %%%
@@ -32,11 +34,11 @@ htmlId := some "background"
 
   Web エンジニア
 
-: 2024年2月 – 現在
+: {htmlSpan (class := "active")}[2024年2月 – 現在]
 
   [Proxima Technology](https://proxima-ai-tech.com/) ソフトウェアエンジニア
 
-: 2026年4月 – 2031年3月
+: {htmlSpan (class := "active")}[2026年4月 – 2031年3月]
 
   [理化学研究所 AIP 深層学習理論チーム](https://aip.riken.jp/labs/math_intel/deep_learn_theory/) 客員研究員
 
