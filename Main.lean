@@ -56,10 +56,6 @@ def profileTheme : Theme := { Theme.default with
                     <img src="assets/icons.svg#github" alt="" width="18" height="18"/>
                     GitHub
                   </a>
-                  <a href={lang ++ "/#contact"}>
-                    <img src="assets/icons.svg#mail" alt="" width="18" height="18"/>
-                    {if ja then "連絡先" else "Contact"}
-                  </a>
                 </div>
               </div>
             </div>
