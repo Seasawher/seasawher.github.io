@@ -18,11 +18,6 @@ I want to help build that community on a solid foundation.
 htmlId := some "background"
 %%%
 
-: Sep 1997
-
-  Born
-  {htmlSpan (class := "location")}[Shiga Prefecture, Japan]
-
 : Apr 2016 – Mar 2020
 
   Bachelor of Science

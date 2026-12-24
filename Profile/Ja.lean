@@ -18,11 +18,6 @@ Lean は数学と計算機科学をつなぐ架け橋となり、新たな数学
 htmlId := some "background"
 %%%
 
-: 1997年9月
-
-  生誕
-  {htmlSpan (class := "location")}[滋賀県]
-
 : 2016年4月 – 2020年3月
 
   学士（理学）
