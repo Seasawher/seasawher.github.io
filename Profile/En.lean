@@ -9,9 +9,9 @@ open Verso Genre Blog
 htmlId := some "about"
 %%%
 
-I’m learning [Lean](https://lean-lang.org/).
-I believe Lean will bridge mathematics and computer science and give rise to a new mathematical community.
-I want to help build that community on a solid foundation.
+I’m interested in [the Lean programming language](https://lean-lang.org/) and am currently learning it.
+Lean will bridge the worlds of programming and mathematics, fostering new interactions between them.
+I look forward to witnessing the new mathematics that Lean will bring into being.
 
 # Background
 %%%
