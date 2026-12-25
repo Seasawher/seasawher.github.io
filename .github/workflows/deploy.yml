@@ -23,7 +23,7 @@ jobs:
       - uses: actions/configure-pages@v6
       - uses: leanprover/lean-action@v1
       - name: Generate the Verso site
-        run: lake exe generate-site
+        run: lake exe site
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

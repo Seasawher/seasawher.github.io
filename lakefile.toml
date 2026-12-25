@@ -1,5 +1,5 @@
 name = "profile"
-defaultTargets = ["generate-site"]
+defaultTargets = ["site"]
 
 [[require]]
 name = "verso"
@@ -10,5 +10,5 @@ rev = "ab16cf436be3799d6b2680647e9bb8c0d606e845"
 name = "Profile"
 
 [[lean_exe]]
-name = "generate-site"
+name = "site"
 root = "Main"
