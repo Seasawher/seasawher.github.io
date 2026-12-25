@@ -1,4 +1,5 @@
 import VersoBlog
+import Profile.SpeakerDeck
 
 open Verso Genre Blog
 
@@ -54,31 +55,31 @@ htmlId := some "talks"
 
   [第27回プログラミングおよびプログラミング言語ワークショップ（PPL 2025）](https://jssst-ppl.org/workshop/2025/program.html#pgroup-A)
 
-- {htmlSpan (class := "date")}[2025年6月]
+- {htmlSpan (class := "date")}[2025年6月 {blob Profile.SpeakerDeck.fpMatsuri2025}[]]
   [![](assets/presentations/thumbnails/fp_matsuri_2025.png)
   Lean 言語は新世代の純粋関数型言語になれるか？](assets/presentations/fp_matsuri_2025.pdf)
 
   [関数型まつり2025](https://fortee.jp/2025fp-matsuri)
 
-- {htmlSpan (class := "date")}[2025年12月]
+- {htmlSpan (class := "date")}[2025年12月 {blob Profile.SpeakerDeck.tpp2025}[]]
   [![](assets/presentations/thumbnails/TPP2025.png)
   Lean で本を執筆する](assets/presentations/TPP2025.pdf)
 
   [TPP2025](https://tpp2025.blogspot.com/)
 
-- {htmlSpan (class := "date")}[2026年1月]
+- {htmlSpan (class := "date")}[2026年1月 {blob Profile.SpeakerDeck.lambdaKansai2026}[]]
   [![](assets/presentations/thumbnails/lambda_kansai_2026.png)
   Lean プロジェクトの依存関係を自動更新する](assets/presentations/lambda_kansai_2026.pdf)
 
   [λ Kansai in Winter 2026](https://lambda-kansai.connpass.com/event/370812/)
 
-- {htmlSpan (class := "date")}[2026年7月]
+- {htmlSpan (class := "date")}[2026年7月 {blob Profile.SpeakerDeck.aiForMath2026}[]]
   [![](assets/presentations/thumbnails/ai4math7.png)
   Lean は証明の正しさを確認するためだけのツール…って思ってませんか？](assets/presentations/ai4math7.pdf)
 
   [AI for Math 勉強会 第二回](https://aiformath.jp/meetings/2026-07-17-02/)
 
-- {htmlSpan (class := "date")}[2026年11月]
+- {htmlSpan (class := "date")}[2026年11月 {blob Profile.SpeakerDeck.tpp2026}[]]
   [![](assets/presentations/thumbnails/TPP2026.png)
   Lean で手続き的プログラムの証明が書けるようになった](assets/presentations/TPP2026.pdf)
 

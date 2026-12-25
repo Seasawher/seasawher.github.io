@@ -1,4 +1,5 @@
 import VersoBlog
+import Profile.SpeakerDeck
 
 open Verso Genre Blog
 
@@ -54,31 +55,31 @@ htmlId := some "talks"
 
   [27th Workshop on Programming and Programming Languages (PPL 2025)](https://jssst-ppl.org/workshop/2025/program.html#pgroup-A)
 
-- {htmlSpan (class := "date")}[Jun 2025]
+- {htmlSpan (class := "date")}[Jun 2025 {blob Profile.SpeakerDeck.fpMatsuri2025}[]]
   [![](assets/presentations/thumbnails/fp_matsuri_2025.png)
   Is Lean a purely functional language for the next generation?](assets/presentations/fp_matsuri_2025.pdf)
 
   [Functional Programming Matsuri 2025](https://fortee.jp/2025fp-matsuri)
 
-- {htmlSpan (class := "date")}[Dec 2025]
+- {htmlSpan (class := "date")}[Dec 2025 {blob Profile.SpeakerDeck.tpp2025}[]]
   [![](assets/presentations/thumbnails/TPP2025.png)
   Writing a book in Lean](assets/presentations/TPP2025.pdf)
 
   [TPP 2025](https://tpp2025.blogspot.com/)
 
-- {htmlSpan (class := "date")}[Jan 2026]
+- {htmlSpan (class := "date")}[Jan 2026 {blob Profile.SpeakerDeck.lambdaKansai2026}[]]
   [![](assets/presentations/thumbnails/lambda_kansai_2026.png)
   Automating dependency updates for Lean projects](assets/presentations/lambda_kansai_2026.pdf)
 
   [λ Kansai in Winter 2026](https://lambda-kansai.connpass.com/event/370812/)
 
-- {htmlSpan (class := "date")}[Jul 2026]
+- {htmlSpan (class := "date")}[Jul 2026 {blob Profile.SpeakerDeck.aiForMath2026}[]]
   [![](assets/presentations/thumbnails/ai4math7.png)
   Is Lean just a tool for checking proofs?](assets/presentations/ai4math7.pdf)
 
   [AI for Math, 2nd meeting](https://aiformath.jp/meetings/2026-07-17-02/)
 
-- {htmlSpan (class := "date")}[Nov 2026]
+- {htmlSpan (class := "date")}[Nov 2026 {blob Profile.SpeakerDeck.tpp2026}[]]
   [![](assets/presentations/thumbnails/TPP2026.png)
   Proving imperative programs in Lean](assets/presentations/TPP2026.pdf)
 

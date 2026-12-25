@@ -290,16 +290,16 @@ h2::before {
 
 :is(#talks, #publications) + ul p:first-child { line-height: 1.65; }
 
-:is(#talks, #publications) + ul p:first-child a {
+:is(#talks, #publications) + ul p:first-child > a {
   display: block;
   font-weight: 630;
   color: var(--ink);
   text-wrap: balance;
 }
 
-:is(#talks, #publications) + ul p:first-child a:hover { color: var(--link); }
+:is(#talks, #publications) + ul p:first-child > a:hover { color: var(--link); }
 
-:is(#talks, #publications) + ul img {
+:is(#talks, #publications) + ul p > a > img {
   position: absolute;
   left: 0;
   top: 50%;
@@ -314,16 +314,28 @@ h2::before {
   box-shadow: 0 3px 9px #1959950c;
 }
 
-:is(#talks, #publications) + ul a:is(:hover, :focus-visible) img { border-color: #8bbcf7; }
+:is(#talks, #publications) + ul p > a:is(:hover, :focus-visible) img { border-color: #8bbcf7; }
 
 :is(#talks, #publications) + ul .date {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: .35rem;
   margin-bottom: .3rem;
   color: var(--muted);
   font-size: .855rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
+
+#talks + ul .date a {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: .25rem;
+}
+
+#talks + ul .date a:hover { background: #def4ef; }
 
 :is(#talks, #publications) + ul p + p {
   font-size: .9rem;
@@ -386,7 +398,7 @@ code {
     min-height: 0;
     padding: calc(100% * 9 / 16 + .85rem) 0 0;
   }
-  :is(#talks, #publications) + ul img {
+  :is(#talks, #publications) + ul p > a > img {
     top: 0;
     translate: none;
     width: 100%;
