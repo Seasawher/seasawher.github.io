@@ -115,3 +115,6 @@ htmlId := some "contact"
 %%%
 
 個別のご相談は Discord の `seasawher` までお願いします。
+
+メールをご希望の方は `froze.honoree-1w%%%` をご使用ください。
+(スパム除けをしています。`%%%` の部分を `@icloud.com` に置換してください)

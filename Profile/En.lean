@@ -115,3 +115,6 @@ htmlId := some "contact"
 %%%
 
 For private discussions, please message me on Discord. My username is `seasawher`.
+
+If you prefer to contact me by email, please use `froze.honoree-1w%%%`.
+(please replace `%%%` with `@icloud.com`.)
