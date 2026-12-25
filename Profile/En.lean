@@ -48,38 +48,38 @@ htmlId := some "background"
 htmlId := some "talks"
 %%%
 
-- [![](assets/presentations/thumbnails/PPL2025.png)
-  {htmlSpan (class := "date")}[Mar 2025]
+- {htmlSpan (class := "date")}[Mar 2025]
+  [![](assets/presentations/thumbnails/PPL2025.png)
   Tools for writing documentation and textbooks in Lean](assets/presentations/PPL2025.pdf)
 
   [27th Workshop on Programming and Programming Languages (PPL 2025)](https://jssst-ppl.org/workshop/2025/program.html#pgroup-A)
 
-- [![](assets/presentations/thumbnails/fp_matsuri_2025.png)
-  {htmlSpan (class := "date")}[Jun 2025]
+- {htmlSpan (class := "date")}[Jun 2025]
+  [![](assets/presentations/thumbnails/fp_matsuri_2025.png)
   Is Lean a purely functional language for the next generation?](assets/presentations/fp_matsuri_2025.pdf)
 
   [Functional Programming Matsuri 2025](https://fortee.jp/2025fp-matsuri)
 
-- [![](assets/presentations/thumbnails/TPP2025.png)
-  {htmlSpan (class := "date")}[Dec 2025]
+- {htmlSpan (class := "date")}[Dec 2025]
+  [![](assets/presentations/thumbnails/TPP2025.png)
   Writing a book in Lean](assets/presentations/TPP2025.pdf)
 
   [TPP 2025](https://tpp2025.blogspot.com/)
 
-- [![](assets/presentations/thumbnails/lambda_kansai_2026.png)
-  {htmlSpan (class := "date")}[Jan 2026]
+- {htmlSpan (class := "date")}[Jan 2026]
+  [![](assets/presentations/thumbnails/lambda_kansai_2026.png)
   Automating dependency updates for Lean projects](assets/presentations/lambda_kansai_2026.pdf)
 
   [λ Kansai in Winter 2026](https://lambda-kansai.connpass.com/event/370812/)
 
-- [![](assets/presentations/thumbnails/ai4math7.png)
-  {htmlSpan (class := "date")}[Jul 2026]
+- {htmlSpan (class := "date")}[Jul 2026]
+  [![](assets/presentations/thumbnails/ai4math7.png)
   Is Lean just a tool for checking proofs?](assets/presentations/ai4math7.pdf)
 
   [AI for Math, 2nd meeting](https://aiformath.jp/meetings/2026-07-17-02/)
 
-- [![](assets/presentations/thumbnails/TPP2026.png)
-  {htmlSpan (class := "date")}[Nov 2026]
+- {htmlSpan (class := "date")}[Nov 2026]
+  [![](assets/presentations/thumbnails/TPP2026.png)
   Proving imperative programs in Lean](assets/presentations/TPP2026.pdf)
 
   [TPP 2026](https://auto-res.github.io/tpp2026/ja/)
@@ -89,20 +89,20 @@ htmlId := some "talks"
 htmlId := some "publications"
 %%%
 
-- [![](assets/publications/thumbnails/lambda-vol5.png)
-  {htmlSpan (class := "date")}[Mar 2025]
+- {htmlSpan (class := "date")}[Mar 2025]
+  [![](assets/publications/thumbnails/lambda-vol5.png)
   Learning Lean by building the natural numbers](https://www.lambdanote.com/products/n-vol-5-no-1)
 
   [n月刊ラムダノート, Vol. 5, No. 1](https://www.lambdanote.com/collections/n) · In Japanese
 
-- [![](assets/publications/thumbnails/leanbook.jpg)
-  {htmlSpan (class := "date")}[Sep 2025]
+- {htmlSpan (class := "date")}[Sep 2025]
+  [![](assets/publications/thumbnails/leanbook.jpg)
   Introduction to the Lean Language from Zero — {htmlSpan (class := "phrase")}[A hands-on] introduction to developing a formal mathematics library](https://www.lambdanote.com/products/leanbook)
 
   [Lambda Note](https://www.lambdanote.com/) · In Japanese
 
-- [![](assets/publications/thumbnails/jorsj-68-133.png)
-  {htmlSpan (class := "date")}[Oct 2025]
+- {htmlSpan (class := "date")}[Oct 2025]
+  [![](assets/publications/thumbnails/jorsj-68-133.png)
   An Additive Approximation Scheme for the Nash Social Welfare Maximization with Identical Additive Valuations](https://arxiv.org/abs/2201.01419)
 
   [Journal of the Operations Research Society of Japan, Vol. 68, No. 4](https://www.jstage.jst.go.jp/article/jorsj/68/4/68_133/_article)

@@ -288,11 +288,12 @@ h2::before {
 
 :is(#talks, #publications) + ul:lang(ja) { word-break: auto-phrase; }
 
+:is(#talks, #publications) + ul p:first-child { line-height: 1.65; }
+
 :is(#talks, #publications) + ul p:first-child a {
   display: block;
   font-weight: 630;
   color: var(--ink);
-  line-height: 1.65;
   text-wrap: balance;
 }
 
@@ -331,7 +332,7 @@ h2::before {
 }
 
 #publications + ul img[src$="/leanbook.jpg"] { object-position: center 9%; }
-#publications + ul .phrase { display: inline-block; }
+#publications + ul .phrase { display: inline-block; text-decoration: inherit; }
 #publications + ul p + p { text-wrap: balance; }
 
 #publications + ul .award {
@@ -380,13 +381,15 @@ code {
   h2::before { width: 2.2rem; height: 2.2rem; background-size: 1.25rem; }
   section + section { margin-top: 2rem; padding-top: 2rem; }
   :is(#talks, #publications) + ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
-  :is(#talks, #publications) + ul li { display: block; min-height: 0; padding-left: 0; }
-  :is(#talks, #publications) + ul img {
-    position: static;
+  :is(#talks, #publications) + ul li {
     display: block;
+    min-height: 0;
+    padding: calc(100% * 9 / 16 + .85rem) 0 0;
+  }
+  :is(#talks, #publications) + ul img {
+    top: 0;
     translate: none;
     width: 100%;
-    margin-bottom: .85rem;
   }
 }
 
