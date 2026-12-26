@@ -85,6 +85,12 @@ htmlId := some "talks"
 
   [TPP 2026](https://auto-res.github.io/tpp2026/ja/)
 
+- {htmlSpan (class := "date")}[Dec 2026]
+  [![](assets/presentations/thumbnails/ProofSummit2026.png)
+  Addressing common questions and misconceptions about Lean](https://seasawher.github.io/ProofSummit2026/)
+
+  [Proof Summit 2026](https://proof-summit.connpass.com/event/415499/)
+
 # Publications
 %%%
 htmlId := some "publications"
