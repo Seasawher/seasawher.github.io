@@ -362,8 +362,6 @@ h2::before {
   background: #fbf9f7;
 }
 
-#oss + ul:lang(ja) p + p { text-align: justify; }
-
 dd p + p { margin-top: .25rem; }
 code {
   background: #e8f2fc;
