@@ -116,6 +116,18 @@ htmlId := some "publications"
 
   {htmlSpan (class := "award")}[[2026 Best JORSJ/TORSJ Paper of the Year](https://orsj.org/award-history)]
 
+# OSS
+%%%
+htmlId := some "oss"
+%%%
+
+- {htmlSpan (class := "date")}[Oct 2023 – Present]
+  [![](assets/oss/thumbnails/lean-by-example.png)
+  Lean by Example](https://github.com/lean-ja/lean-by-example)
+
+  This online reference explains each part of Lean’s syntax with engaging, easy-to-follow examples.
+  My goal is to document everything I know about Lean.
+
 # Contact
 %%%
 htmlId := some "contact"

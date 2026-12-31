@@ -116,6 +116,18 @@ htmlId := some "publications"
 
   {htmlSpan (class := "award")}[[2026年 日本オペレーションズ・リサーチ学会 論文賞](https://orsj.org/award-history) 受賞]
 
+# OSS
+%%%
+htmlId := some "oss"
+%%%
+
+- {htmlSpan (class := "date")}[2023年10月 – 現在]
+  [![](assets/oss/thumbnails/lean-by-example.png)
+  Lean by Example](https://github.com/lean-ja/lean-by-example)
+
+  Lean の各構文要素を豊富な具体例をもとに解説するオンラインリファレンスです。
+  著者の私が Lean について知っていることを全て余さず記載することを目指しています。
+
 # 連絡先
 %%%
 htmlId := some "contact"

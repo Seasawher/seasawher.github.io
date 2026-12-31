@@ -183,7 +183,7 @@ h1 { font-size: 2rem; }
 }
 
 article { overflow-wrap: anywhere; }
-article:lang(ja) { line-height: 1.97; }
+article:lang(ja) { line-height: 1.97; line-break: strict; }
 article p { text-wrap: pretty; }
 article a { font-weight: 550; }
 article a:hover { color: #084bb2; text-decoration: underline; }
@@ -215,6 +215,7 @@ h2::before {
 #background { --icon: url("icons.svg#background"); }
 #talks { --icon: url("icons.svg#talks"); }
 #publications { --icon: url("icons.svg#publications"); }
+#oss { --icon: url("icons.svg#oss"); }
 #contact { --icon: url("icons.svg#contact"); }
 
 #background + dl {
@@ -274,7 +275,7 @@ h2::before {
   text-wrap: balance;
 }
 
-:is(#talks, #publications) + ul {
+:is(#talks, #publications, #oss) + ul {
   --thumbnail: clamp(9rem, 16vw, 12rem);
   display: grid;
   gap: 1.875rem;
@@ -283,7 +284,7 @@ h2::before {
   padding: 0;
 }
 
-:is(#talks, #publications) + ul li {
+:is(#talks, #publications, #oss) + ul li {
   position: relative;
   display: grid;
   align-content: center;
@@ -291,20 +292,18 @@ h2::before {
   padding-left: calc(var(--thumbnail) + 1.35rem);
 }
 
-:is(#talks, #publications) + ul:lang(ja) { word-break: auto-phrase; }
+:is(#talks, #publications, #oss) + ul p:first-child { line-height: 1.65; }
 
-:is(#talks, #publications) + ul p:first-child { line-height: 1.65; }
-
-:is(#talks, #publications) + ul p:first-child > a {
+:is(#talks, #publications, #oss) + ul p:first-child > a {
   display: block;
   font-weight: 630;
   color: var(--ink);
   text-wrap: balance;
 }
 
-:is(#talks, #publications) + ul p:first-child > a:hover { color: var(--link); }
+:is(#talks, #publications, #oss) + ul p:first-child > a:hover { color: var(--link); }
 
-:is(#talks, #publications) + ul p > a > img {
+:is(#talks, #publications, #oss) + ul p > a > img {
   position: absolute;
   left: 0;
   top: 50%;
@@ -319,9 +318,9 @@ h2::before {
   box-shadow: 0 3px 9px #1959950c;
 }
 
-:is(#talks, #publications) + ul p > a:is(:hover, :focus-visible) img { border-color: #8bbcf7; }
+:is(#talks, #publications, #oss) + ul p > a:is(:hover, :focus-visible) img { border-color: #8bbcf7; }
 
-:is(#talks, #publications) + ul .date {
+:is(#talks, #publications, #oss) + ul .date {
   display: flex;
   align-items: center;
   gap: .35rem;
@@ -342,7 +341,7 @@ h2::before {
 
 #talks + ul .date a:hover { background: #def4ef; }
 
-:is(#talks, #publications) + ul p + p {
+:is(#talks, #publications, #oss) + ul p + p {
   font-size: .9rem;
   color: var(--muted);
   margin-top: .2rem;
@@ -357,6 +356,13 @@ h2::before {
   padding-left: 1.8em;
   background: url("icons.svg#award") left calc(.5lh - .7em) / 1.4em no-repeat;
 }
+
+#oss + ul img[src$="/lean-by-example.png"] {
+  object-fit: contain;
+  background: #fbf9f7;
+}
+
+#oss + ul:lang(ja) p + p { text-align: justify; }
 
 dd p + p { margin-top: .25rem; }
 code {
@@ -398,13 +404,13 @@ code {
   h2:lang(ja) { font-size: 1.3rem; }
   h2::before { width: 2.2rem; height: 2.2rem; background-size: 1.25rem; }
   section + section { margin-top: 2rem; padding-top: 2rem; }
-  :is(#talks, #publications) + ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
-  :is(#talks, #publications) + ul li {
+  :is(#talks, #publications, #oss) + ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+  :is(#talks, #publications, #oss) + ul li {
     display: block;
     min-height: 0;
     padding: calc(100% * 9 / 16 + .85rem) 0 0;
   }
-  :is(#talks, #publications) + ul p > a > img {
+  :is(#talks, #publications, #oss) + ul p > a > img {
     top: 0;
     translate: none;
     width: 100%;
