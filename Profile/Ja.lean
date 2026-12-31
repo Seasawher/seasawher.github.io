@@ -116,7 +116,7 @@ htmlId := some "publications"
 
   {htmlSpan (class := "award")}[[2026年 日本オペレーションズ・リサーチ学会 論文賞](https://orsj.org/award-history) 受賞]
 
-# OSS
+# GitHub
 %%%
 htmlId := some "oss"
 %%%
